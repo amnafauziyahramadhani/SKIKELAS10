@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mengenal Nasab Nabi Muhammad ﷺ | Media Pembelajaran SKI Kelas X</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigasi Utama -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#beranda" class="brand" onclick="navigateTo('beranda')">
+        <span class="brand-icon">☪</span>
+        <div class="brand-text">
+          <span class="brand-title">SKI Digital</span>
+          <span class="brand-sub">Kelas X SMA</span>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <button class="nav-btn active" data-target="beranda">Beranda</button>
+        <button class="nav-btn" data-target="tujuan">Tujuan</button>
+        <button class="nav-btn" data-target="materi">Materi & Silsilah</button>
+        <button class="nav-btn" data-target="video">Video & Visual</button>
+        <button class="nav-btn" data-target="game">Permainan</button>
+        <button class="nav-btn" data-target="kuis">Kuis & Evaluasi</button>
+        <button class="nav-btn btn-config" data-target="pengaturan" title="Pengaturan Integrasi Google">⚙ Guru</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-wrapper">
+    <!-- 1. HALAMAN BERANDA -->
+    <section id="beranda" class="page-section active">
+      <div class="hero-card">
+        <div class="islamic-ornament">۞ ﷽ ۞</div>
+        <span class="badge-gold">Materi SKI Kelas X SMA • Sirah Nabawiyah</span>
+        <h1>Mengenal Nasab Nabi Muhammad ﷺ</h1>
+        <p class="hero-subtitle">Menelusuri Garis Keturunan Manusia Mulia</p>
+        <p class="hero-desc">
+          Pelajari kemuliaan garis keturunan Rasulullah ﷺ berdasarkan rujukan sirah terpercaya
+          <em>Ar-Rahiq Al-Makhtum</em> karya Syaikh Shafiyyurrahman Al-Mubarakfuri melalui pohon silsilah interaktif, permainan edukatif, dan evaluasi mandiri.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="navigateTo('tujuan')">Mulai Belajar →</button>
+          <button class="btn-outline" onclick="navigateTo('materi')">Jelajahi Pohon Nasab</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>21 Generasi</strong>
+            <span>Silsilah hingga Adnan</span>
+          </div>
+          <div class="stat-item">
+            <strong>2 Gim Edukatif</strong>
+            <span>Cocok Tokoh & Urut Nasab</span>
+          </div>
+          <div class="stat-item">
+            <strong>10 Soal Kuis</strong>
+            <span>Pembahasan & Sertifikat</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HALAMAN TUJUAN PEMBELAJARAN -->
+    <section id="tujuan" class="page-section">
+      <div class="section-header">
+        <span class="section-tag">Panduan Belajar</span>
+        <h2>Capaian & Tujuan Pembelajaran</h2>
+      </div>
+
+      <div class="cp-banner">
+        <div class="cp-icon">🎯</div>
+        <div>
+          <h3>Capaian Pembelajaran (CP)</h3>
+          <p>“Peserta didik memahami sejarah nasab Nabi Muhammad ﷺ.”</p>
+        </div>
+      </div>
+
+      <div class="goals-grid">
+        <div class="goal-card">
+          <div class="goal-num">01</div>
+          <h4>Pengertian Nasab</h4>
+          <p>Peserta didik mampu menjelaskan pengertian nasab serta urgensi menjaga kemurnian garis keturunan dalam tradisi masyarakat Arab dan Islam.</p>
+        </div>
+        <div class="goal-card">
+          <div class="goal-num">02</div>
+          <h4>Nasab Garis Ayah</h4>
+          <p>Peserta didik mampu mengetahui dan melafalkan urutan nasab Nabi Muhammad ﷺ dari garis ayah hingga Adnan secara runtut.</p>
+        </div>
+        <div class="goal-card">
+          <div class="goal-num">03</div>
+          <h4>Tokoh-Tokoh Penting</h4>
+          <p>Peserta didik mampu mengidentifikasi peran strategis tokoh-tokoh utama dalam silsilah Rasulullah ﷺ seperti Qushay, Hasyim, dan Abdul Muthalib.</p>
+        </div>
+        <div class="goal-card">
+          <div class="goal-num">04</div>
+          <h4>Kemuliaan Nasab</h4>
+          <p>Peserta didik mampu menjelaskan kemuliaan nasab Nabi Muhammad ﷺ sebagai keturunan pilihan dari Bani Hasyim dan suku Quraisy.</p>
+        </div>
+      </div>
+
+      <div class="section-footer-nav">
+        <button class="btn-primary" onclick="navigateTo('materi')">Lanjut ke Materi Pembelajaran →</button>
+      </div>
+    </section>
+
+    <!-- 3. MATERI PEMBELAJARAN INTERAKTIF -->
+    <section id="materi" class="page-section">
+      <div class="section-header">
+        <span class="section-tag">Eksplorasi Sirah</span>
+        <h2>Materi Pembelajaran Interaktif</h2>
+        <p>Pelajari materi secara bertahap dan klik setiap nama tokoh pada pohon silsilah untuk melihat biografi singkatnya.</p>
+      </div>
+
+      <!-- Tab Materi Bertahap -->
+      <div class="material-tabs">
+        <button class="mat-tab active" onclick="openMaterialTab(event, 'mat-1')">1. Pengertian & Kemuliaan</button>
+        <button class="mat-tab" onclick="openMaterialTab(event, 'mat-2')">2. Pohon Silsilah Interaktif</button>
+        <button class="mat-tab" onclick="openMaterialTab(event, 'mat-3')">3. Bani Hasyim & Quraisy</button>
+        <button class="mat-tab" onclick="openMaterialTab(event, 'mat-4')">4. Ketentuan Riwayat Nasab</button>
+      </div>
+
+      <!-- Konten Tab 1 -->
+      <div id="mat-1" class="mat-panel active">
+        <div class="content-card">
+          <h3>Pengertian Nasab dalam Islam</h3>
+          <p>
+            Secara bahasa, <strong>nasab (النَّسَب)</strong> berarti pertalian kekerabatan atau garis keturunan berdasarkan hubungan darah dari pihak ayah maupun ibu. Dalam tradisi bangsa Arab, ilmu nasab (<em>'Ilmu al-Ansab</em>) memiliki kedudukan sangat tinggi sebagai identitas kehormatan kabilah.
+          </p>
+          <div class="callout-gold">
+            <strong>Kemuliaan Nasab Rasulullah ﷺ:</strong><br />
+            Allah ﷻ memilihkan nasab paling suci dan terhormat bagi penutup para nabi. Dalam hadis riwayat Muslim, Rasulullah ﷺ bersabda bahwa Allah memilih Kinanah dari keturunan Ismail, memilih Quraisy dari Kinanah, memilih Bani Hasyim dari Quraisy, dan memilih beliau dari Bani Hasyim. Seluruh leluhur beliau terjaga dari pernikahan jahiliah yang tercela.
+          </div>
+        </div>
+      </div>
+
+      <!-- Konten Tab 2: Pohon Keluarga Interaktif -->
+      <div id="mat-2" class="mat-panel">
+        <div class="tree-layout">
+          <div class="tree-container">
+            <div class="tree-instruction">
+              👆 <strong>Klik salah satu nama tokoh</strong> di bawah ini (urut dari generasi tertua hingga Nabi Muhammad ﷺ) untuk membaca penjelasan detailnya:
+            </div>
+            <div class="family-tree-grid" id="familyTreeGrid">
+              <!-- Diisi otomatis oleh JavaScript -->
+            </div>
+          </div>
+          <aside class="bio-drawer" id="bioDrawer">
+            <div class="bio-badge">Detail Tokoh Silsilah</div>
+            <h3 id="bioName">Pilih Tokoh pada Silsilah</h3>
+            <p class="bio-order" id="bioOrder">Klik kartu nama di samping untuk melihat keterangan.</p>
+            <div class="bio-divider"></div>
+            <p id="bioDesc">
+              Silsilah Nabi Muhammad ﷺ dari garis ayah hingga Adnan terdiri atas 21 generasi yang disepakati para ulama ahli sirah dan ahli nasab.
+            </p>
+            <div class="bio-highlight" id="bioHighlight">
+              Sumber: Kitab Ar-Rahiq Al-Makhtum
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Konten Tab 3 -->
+      <div id="mat-3" class="mat-panel">
+        <div class="content-card">
+          <h3>Kedudukan Suku Quraisy dan Bani Hasyim</h3>
+          <div class="two-col-info">
+            <div class="info-box">
+              <h4>🏛️ Suku Quraisy</h4>
+              <p>
+                Quraisy adalah gelar bagi <strong>Fihr bin Malik</strong> (atau An-Nadhr bin Kinanah). Suku ini menjadi pemimpin seluruh kabilah Arab di Makkah setelah Qushay bin Kilab menyatukan mereka dan memegang kendali penuh atas pengelolaan Ka'bah (<em>Hijabah, Siqayah, Rifadah, Nadwah, dan Liwa'</em>).
+              </p>
+            </div>
+            <div class="info-box">
+              <h4>🌟 Bani Hasyim</h4>
+              <p>
+                Dinamakan dari <strong>Hasyim bin Abdu Manaf</strong> (nama aslinya 'Amr). Ia mendapat gelar <em>Hasyim</em> (pemecah roti) karena kedermawanannya meremukkan roti ke dalam kuah daging untuk menjamu para jamaah haji yang kelaparan di Makkah. Bani Hasyim dikenal sebagai klan paling dermawan dan berwibawa.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Konten Tab 4 -->
+      <div id="mat-4" class="mat-panel">
+        <div class="content-card">
+          <h3>Ketepatan Sejarah: Batas Kesepakatan Nasab hingga Adnan</h3>
+          <p>
+            Dalam kajian <em>Ar-Rahiq Al-Makhtum</em>, para ulama membagi silsilah Nabi Muhammad ﷺ menjadi tiga tingkatan keabsahan:
+          </p>
+          <ul class="styled-list">
+            <li>
+              <strong>1. Dari Muhammad ﷺ hingga Adnan (Disepakati / Shahih):</strong> Seluruh ahli sirah dan nasab sepakat tanpa perbedaan mengenai urutan 21 generasi ini.
+            </li>
+            <li>
+              <strong>2. Dari Adnan hingga Nabi Ibrahim عليه السلام (Dipreselisihkan):</strong> Terdapat perbedaan riwayat di kalangan sejarawan mengenai jumlah dan nama generasi antara Adnan dan Nabi Ismail عليه السلام. Oleh karena itu, <strong>silsilah di atas Adnan tidak boleh ditetapkan sebagai fakta sejarah yang pasti</strong>, meskipun disepakati bahwa Adnan adalah keturunan Nabi Ismail bin Ibrahim عليهما السلام.
+            </li>
+            <li>
+              <strong>3. Dari Nabi Ibrahim عليه السلام hingga Nabi Adam عليه السلام:</strong> Sebagian besar bersumber dari riwayat Ahlul Kitab yang tidak dapat dipastikan kebenarannya secara mutlak.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="section-footer-nav">
+        <button class="btn-outline" onclick="navigateTo('tujuan')">← Sebelumnya</button>
+        <button class="btn-primary" onclick="navigateTo('video')">Lanjut ke Video & Visual →</button>
+      </div>
+    </section>
+
+    <!-- 4. FITUR VIDEO DAN ILUSTRASI -->
+    <section id="video" class="page-section">
+      <div class="section-header">
+        <span class="section-tag">Multimedia & Visual</span>
+        <h2>Video Pembelajaran & Bagan Silsilah</h2>
+        <p>Simak penjelasan visual mengenai garis keturunan Rasulullah ﷺ dan alur silsilah utama.</p>
+      </div>
+
+      <div class="media-grid">
+        <div class="video-card">
+          <h3>📺 Video Pembelajaran SKI</h3>
+          <div class="video-wrapper">
+            <iframe
+              id="lessonVideoFrame"
+              src="https://www.youtube.com/embed/videoseries?list=PL_placeholder"
+              title="Video Pembelajaran Nasab Nabi Muhammad ﷺ"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-input-bar">
+            <input type="text" id="customYoutubeUrl" placeholder="Tempel tautan YouTube pembelajaran di sini..." />
+            <button class="btn-secondary" onclick="updateVideoUrl()">Ganti Video</button>
+          </div>
+          <p class="caption-note">*Guru dapat mengganti tautan video YouTube kapan saja sesuai materi kelas.</p>
+        </div>
+
+        <div class="illustration-card">
+          <h3>🕌 Ilustrasi Skema Silsilah Utama</h3>
+          <p class="caption-note">Visualisasi cabang keluarga Bani Hasyim (tanpa penggambaran fisik/wajah Nabi ﷺ sesuai adab Islam).</p>
+          <!-- Ilustrasi SVG Bagan Islami -->
+          <div class="svg-diagram-box">
+            <svg viewBox="0 0 420 340" class="nasab-svg" role="img" aria-label="Bagan Skema Silsilah Nabi Muhammad SAW">
+              <defs>
+                <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#D4AF37" />
+                  <stop offset="100%" stop-color="#F3D675" />
+                </linearGradient>
+              </defs>
+              <!-- Garis Penghubung -->
+              <line x1="210" y1="45" x2="210" y2="85" stroke="#D4AF37" stroke-width="2.5" stroke-dasharray="4 3" />
+              <line x1="210" y1="125" x2="210" y2="160" stroke="#0F2342" stroke-width="2.5" />
+              <line x1="210" y1="200" x2="210" y2="235" stroke="#0F2342" stroke-width="2.5" />
+              <line x1="210" y1="235" x2="115" y2="235" stroke="#0F2342" stroke-width="2" />
+              <line x1="210" y1="235" x2="305" y2="235" stroke="#0F2342" stroke-width="2" />
+              <line x1="115" y1="235" x2="115" y2="265" stroke="#0F2342" stroke-width="2" />
+              <line x1="305" y1="235" x2="305" y2="265" stroke="#0F2342" stroke-width="2" />
+
+              <!-- Node 1: Adnan -->
+              <rect x="120" y="10" width="180" height="36" rx="18" fill="#0F2342" stroke="#D4AF37" stroke-width="2" />
+              <text x="210" y="33" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="bold">Adnan (Batas Disepakati)</text>
+
+              <!-- Node 2: Qushay & Hasyim -->
+              <rect x="105" y="85" width="210" height="40" rx="10" fill="#F8FAFC" stroke="#0F2342" stroke-width="2" />
+              <text x="210" y="110" text-anchor="middle" fill="#0F2342" font-size="12.5" font-weight="bold">Qushay → Abdu Manaf → Hasyim</text>
+
+              <!-- Node 3: Abdul Muthalib -->
+              <rect x="125" y="160" width="170" height="40" rx="10" fill="#F8FAFC" stroke="#0F2342" stroke-width="2" />
+              <text x="210" y="185" text-anchor="middle" fill="#0F2342" font-size="13" font-weight="bold">Abdul Muthalib (Syaibah)</text>
+
+              <!-- Node 4A: Abdullah -->
+              <rect x="35" y="265" width="160" height="48" rx="10" fill="#0F2342" />
+              <text x="115" y="286" text-anchor="middle" fill="#F3D675" font-size="12" font-weight="bold">Abdullah (Ayah)</text>
+              <text x="115" y="303" text-anchor="middle" fill="#FFFFFF" font-size="11">+ Aminah binti Wahb</text>
+
+              <!-- Node 4B: Paman Utama -->
+              <rect x="225" y="265" width="160" height="48" rx="10" fill="#EFF6FF" stroke="#0F2342" stroke-width="1.5" />
+              <text x="305" y="286" text-anchor="middle" fill="#0F2342" font-size="11.5" font-weight="bold">Saudara Ayah (Paman)</text>
+              <text x="305" y="303" text-anchor="middle" fill="#334155" font-size="10.5">Abu Thalib, Hamzah, Abbas</text>
+            </svg>
+          </div>
+          <div class="prophet-calligraphy-box">
+            <span class="arabic-title">مُحَمَّدٌ رَسُولُ اللَّهِ ﷺ</span>
+            <small>Putra Tunggal Abdullah bin Abdul Muthalib & Aminah binti Wahb</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-footer-nav">
+        <button class="btn-outline" onclick="navigateTo('materi')">← Sebelumnya</button>
+        <button class="btn-primary" onclick="navigateTo('game')">Lanjut ke Permainan Edukatif →</button>
+      </div>
+    </section>
+
+    <!-- 5. FITUR PERMAINAN EDUKATIF -->
+    <section id="game" class="page-section">
+      <div class="section-header">
+        <span class="section-tag">Belajar Sambil Bermain</span>
+        <h2>Permainan Edukatif Nasab</h2>
+        <p>Uji ingatanmu melalui dua tantangan interaktif berikut sebelum mengerjakan kuis evaluasi.</p>
+      </div>
+
+      <!-- Permainan 1: Mencocokkan Tokoh & Keterangan -->
+      <div class="game-box">
+        <div class="game-header">
+          <h3>🧩 Permainan 1: Cocokkan Tokoh & Perannya</h3>
+          <button class="btn-secondary" onclick="initMatchingGame()">Acak Ulang</button>
+        </div>
+        <p class="game-desc">Klik satu <strong>Nama Tokoh</strong> di kolom kiri, lalu klik <strong>Keterangan yang Sesuai</strong> di kolom kanan.</p>
+        <div class="match-container">
+          <div class="match-col" id="matchNamesCol"></div>
+          <div class="match-col" id="matchDescCol"></div>
+        </div>
+        <div id="matchFeedback" class="game-feedback"></div>
+      </div>
+
+      <!-- Permainan 2: Drag and Drop Urutan Nasab -->
+      <div class="game-box">
+        <div class="game-header">
+          <h3>🔢 Permainan 2: Susun Urutan Nasab (Drag & Drop)</h3>
+          <button class="btn-secondary" onclick="initSortGame()">Reset Urutan</button>
+        </div>
+        <p class="game-desc">
+          Seret dan lepas (atau gunakan tombol ▲ ▼ pada layar sentuh HP) untuk menyusun urutan nasab dari <strong>generasi paling atas (Hasyim) hingga Nabi Muhammad ﷺ (paling bawah)</strong>.
+        </p>
+        <ul class="sortable-list" id="sortableNasabList"></ul>
+        <div class="game-actions">
+          <button class="btn-primary" onclick="checkSortOrder()">Periksa Urutan Nasab</button>
+        </div>
+        <div id="sortFeedback" class="game-feedback"></div>
+      </div>
+
+      <div class="section-footer-nav">
+        <button class="btn-outline" onclick="navigateTo('video')">← Sebelumnya</button>
+        <button class="btn-primary" onclick="navigateTo('kuis')">Mulai Kuis Evaluasi →</button>
+      </div>
+    </section>
+
+    <!-- 6 & 7. FITUR KUIS INTERAKTIF & HALAMAN EVALUASI -->
+    <section id="kuis" class="page-section">
+      <div class="section-header">
+        <span class="section-tag">Evaluasi Mandiri</span>
+        <h2>Kuis Interaktif Sejarah Nasab Nabi Muhammad ﷺ</h2>
+      </div>
+
+      <!-- Form Identitas Peserta Didik -->
+      <div id="studentIntroCard" class="quiz-intro-card">
+        <h3>Identitas Peserta Didik</h3>
+        <p>Lengkapi data dirimu agar nilai otomatis tercatat ke lembar rekap guru.</p>
+        <form id="studentForm" onsubmit="startQuiz(event)">
+          <div class="form-group">
+            <label for="studentName">Nama Lengkap / Kode Siswa *</label>
+            <input type="text" id="studentName" required placeholder="Contoh: Ahmad Fauzan" />
+          </div>
+          <div class="form-group">
+            <label for="studentClass">Kelas *</label>
+            <input type="text" id="studentClass" required placeholder="Contoh: X IPA 1 / X-A" />
+          </div>
+          <button type="submit" class="btn-primary full-width">Mulai Mengerjakan Kuis (10 Soal) →</button>
+        </form>
+      </div>
+
+      <!-- Area Pengerjaan Kuis -->
+      <div id="quizPlayArea" class="quiz-play-area hidden">
+        <div class="quiz-topbar">
+          <span id="quizProgressText">Soal 1 dari 10</span>
+          <span class="live-score-badge">Skor Sementara: <strong id="liveScore">0</strong></span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="quizProgressBar"></div>
+        </div>
+
+        <div class="question-card">
+          <h3 id="questionText">Pertanyaan akan muncul di sini</h3>
+          <div class="options-list" id="optionsContainer"></div>
+
+          <!-- Umpan Balik & Pembahasan Langsung -->
+          <div id="instantExplanation" class="explanation-box hidden">
+            <div id="answerStatusBadge" class="status-badge"></div>
+            <p id="explanationText"></p>
+            <button class="btn-primary" id="nextQuestionBtn" onclick="nextQuestion()">Soal Berikutnya →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. HALAMAN EVALUASI & SERTIFIKAT -->
+      <div id="evaluationArea" class="evaluation-area hidden">
+        <div class="eval-card">
+          <div class="eval-header">
+            <span class="badge-gold">Hasil Evaluasi Akhir</span>
+            <h2 id="evalGreeting">Selamat Menyelesaikan Kuis!</h2>
+            <p id="evalStudentMeta"></p>
+          </div>
+
+          <div class="score-summary-grid">
+            <div class="score-box total">
+              <span>Nilai Akhir</span>
+              <strong id="finalScoreDisplay">0</strong>
+            </div>
+            <div class="score-box correct">
+              <span>Jawaban Benar</span>
+              <strong id="correctCountDisplay">0</strong>
+            </div>
+            <div class="score-box wrong">
+              <span>Jawaban Salah</span>
+              <strong id="wrongCountDisplay">0</strong>
+            </div>
+          </div>
+
+          <div class="motivation-box" id="motivationMessage"></div>
+
+          <!-- Status Pengiriman ke Google Spreadsheet -->
+          <div id="syncStatusBox" class="sync-status">
+            ⏳ Sedang mengirim hasil nilai ke Google Spreadsheet guru...
+          </div>
+
+          <!-- Sertifikat Apresiasi Digital -->
+          <div class="certificate-box" id="certificateCard">
+            <div class="cert-border">
+              <div class="cert-ornament">۞ SERTIFIKAT APRESIASI BELAJAR ۞</div>
+              <p class="cert-sub">Diberikan kepada:</p>
+              <h3 class="cert-name" id="certStudentName">Nama Siswa</h3>
+              <p class="cert-class" id="certStudentClass">Kelas X</p>
+              <p class="cert-body">
+                Telah menyelesaikan pembelajaran interaktif dan evaluasi materi<br />
+                <strong>“Sejarah Nasab Nabi Muhammad ﷺ”</strong><br />
+                dengan perolehan nilai <strong id="certScore">100</strong> pada tanggal <span id="certDate"></span>.
+              </p>
+              <div class="cert-footer">
+                <span>Media Pembelajaran SKI Digital</span>
+                <span>•</span>
+                <span>Sirah Nabawiyah</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="eval-actions">
+            <button class="btn-outline" onclick="retryQuiz()">↻ Ulangi Kuis</button>
+            <button class="btn-primary" onclick="window.print()">🖨 Cetak / Simpan Sertifikat (PDF)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL PENGATURAN INTEGRASI GOOGLE (KHUSUS GURU) -->
+    <section id="pengaturan" class="page-section">
+      <div class="section-header">
+        <span class="section-tag">Konfigurasi Guru</span>
+        <h2>Integrasi Google Spreadsheet & Apps Script</h2>
+        <p>Masukkan URL Web App Google Apps Script dan ID Spreadsheet untuk menyimpan nilai peserta didik secara otomatis.</p>
+      </div>
+
+      <div class="content-card">
+        <form id="googleConfigForm" onsubmit="saveGoogleConfig(event)">
+          <div class="form-group">
+            <label for="webAppUrlInput">URL Web App Google Apps Script *</label>
+            <input
+              type="url"
+              id="webAppUrlInput"
+              placeholder="https://script.google.com/macros/s/AKfycbx.../exec"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="spreadsheetIdInput">Google Spreadsheet ID *</label>
+            <input
+              type="text"
+              id="spreadsheetIdInput"
+              placeholder="Contoh: 1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms"
+              required
+            />
+          </div>
+          <div class="hero-actions">
+            <button type="submit" class="btn-primary">Simpan Pengaturan</button>
+            <button type="button" class="btn-secondary" onclick="testGoogleConnection()">Uji Koneksi Spreadsheet</button>
+          </div>
+        </form>
+        <div id="configFeedback" class="game-feedback"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Media Pembelajaran Interaktif SKI Kelas X SMA • Materi: Sejarah Nasab Nabi Muhammad ﷺ</p>
+    <small>Referensi Utama: Kitab <em>Ar-Rahiq Al-Makhtum</em> – Syaikh Shafiyyurrahman Al-Mubarakfuri</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
